@@ -1,0 +1,23 @@
+{
+  "expression_labels": [
+    "angry",
+    "disgust",
+    "fear",
+    "happy",
+    "neutral",
+    "sad",
+    "surprise"
+  ],
+  "product_labels": [
+    "bottle",
+    "cup",
+    "phone",
+    "laptop",
+    "book",
+    "bag",
+    "chair",
+    "table",
+    "keyboard",
+    "mouse"
+  ]
+}
