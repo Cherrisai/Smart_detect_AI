@@ -1,4 +1,4 @@
-# CNN Vision Dashboard — End-to-End Guide
+# CNN Vision Dashboard 
 
 > **Face Expressions · Human Counting · Daily Products Detection**  
 > Jupyter training → FastAPI deployment → Streamlit dashboard
